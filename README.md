@@ -1,4 +1,4 @@
-## Test topshirig'i ma'lumotlari (PDF ga asosan)
+## Test topshirig'i ma'lumotlari
 - **Ism**: Rakhmatov Doniyor Turg'un o'g'li
 - **Vazifa qancha vaqt oldi**: 11 soat
 - **Qiyin bo‘lgan joylar**: Vanilla Js da ishlamaganim uchun Vanilla JS va React o'rtasidagi ma'lumot almashinuvi (localStorage orqali) biroz qiyinchilik tug'dirdi. Ammo tanishlarim va AI orqali so'rab o'rganib bajardim.
@@ -20,19 +20,10 @@ Bu loyiha Click kompaniyasining Frontend Intern test topshirig'i sifatida yarati
 - **Responsive dizayn**: Desktopda ikki ustun, mobilda vertikal joylashuv. Tugmalar uchun hover/active holatlar qo'shilgan, Flex/Grid ishlatilgan.
 
 ## O'rnatish va ishga tushirish
-1. Repositoryni clone qiling: `git clone https://github.com/sizning-username/mini-marketplace.git`
+1. Repositoryni clone qiling: `git clone https://github.com/....`
 2. Papkaga o'ting: `cd mini-marketplace`
 3. Agar React qismi uchun npm ishlatilgan bo'lsa: `npm install` (yoki yarn install)
 4. Loyihani ishga tushiring: Brauzerda `index.html` ni oching (yoki Vite/CRA orqali `npm run dev`).
 
 ## Ishlatilgan API
 - Mahsulotlar: [FakeStore API](https://fakestoreapi.com/products)
-
-
-- **Demo havolasi**: [Agar GitHub Pages orqali deploy qilgan bo'lsangiz: https://sizning-username.github.io/mini-marketplace] (agar bo'lmasa, "Demo mavjud emas" deb yozing).
-
-## Qiyinliklar va yechimlar
-[Bu bo'lim ixtiyoriy, lekin foydali: Masalan, localStorage bilan sinxronizatsiyani ta'minlash uchun custom eventlardan foydalandim.]
-
-## Litsenziya
-MIT License (yoki loyihangizga mos litsenziya).
