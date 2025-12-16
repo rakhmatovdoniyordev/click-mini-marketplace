@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Marketplace</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="products" class="products-section">
+        <h2>Loading...</h2>
+      </div> <!-- Products bo'limi (Vanilla JS) -->
+      <div id="cart-root" class="cart-section"></div> <!-- Cart bo'limi (React) -->
+    </div>
+    <script type="module" src="/src/products.js"></script> <!-- Vanilla JS script -->
+    <script type="module" src="/src/main.jsx"></script> <!-- React script -->
+  </body>
+</html>
