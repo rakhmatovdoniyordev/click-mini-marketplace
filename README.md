@@ -2,9 +2,12 @@
 - **Ism**: Rakhmatov Doniyor Turg'un o'g'li
 - **Vazifa qancha vaqt oldi**: 11 soat
 - **Qiyin bo‘lgan joylar**: Vanilla Js da ishlamaganim uchun Vanilla JS va React o'rtasidagi ma'lumot almashinuvi (localStorage orqali) biroz qiyinchilik tug'dirdi. Ammo tanishlarim va AI orqali so'rab o'rganib bajardim.
+## Demo havolasi
+Loyiha jonli holatda quyidagi havola orqali ko'rish mumkin:
+🔗 [https://click-mini-marketplace-orpin.vercel.app](https://click-mini-marketplace-orpin.vercel.app/)
 
 - **Interfeys skrinshotlari**:
-  - Desktop versiya: ![Desktop Screenshot](screenshots/desktop.jpeg)
+  - Desktop versiya: ![Desktop Screenshot](screenshots/desktop.jpg)
   - Mobil versiya: ![Mobile Screenshot](screenshots/mobile.jpg)
   - Mobil versiya 2: ![Mobile Screenshot](screenshots/mobile2.jpg)
   - Savat bo'limi: ![Cart Screenshot](screenshots/cart.jpg)
